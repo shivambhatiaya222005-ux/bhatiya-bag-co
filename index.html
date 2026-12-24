@@ -1,24 +1,452 @@
-<!doctype html><html lang="en-IN"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bhatia Bag Co. | Wholesale School, Pitthu & Ladies Bags, Meerut</title>
-<meta name="description" content="Bag manufacturers and wholesalers in Malyana, Meerut since 2000. School bags, pitthu bags and ladies handbags, all-India supply.">
-<meta name="theme-color" content="#6B1124"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg">
-<style>
-:root{--n:#6B1124;--g:#c9a227;--l:#fDf6f7}*{box-sizing:border-box}
-body{margin:0;font-family:system-ui,sans-serif;background:var(--l);color:var(--n);padding-bottom:70px}
-header,nav{background:var(--n);color:#fff}header{padding:12px;border-bottom:3px solid var(--g)}h1{margin:0;font:700 24px Georgia,serif}
-small{display:block}main{padding:12px;max-width:900px;margin:auto}
-input,select,textarea{width:100%;padding:10px;margin:4px 0;border:1px solid #bbc;border-radius:6px;font:inherit}
-button,.b{display:inline-block;background:var(--n);color:#fff;border:1px solid var(--g);border-radius:6px;padding:9px 12px;margin:3px 2px;font:inherit;text-decoration:none;cursor:pointer}
-.w{background:#8B1E36}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
-.c{background:#fff;border-radius:8px;padding:8px;margin-bottom:10px}img{max-width:100%}.c img{width:100%;aspect-ratio:1;object-fit:contain}
-.ph{display:flex;overflow:auto;gap:6px}.ph img{width:85%;flex:none}.ph img.z{width:220%}
-nav{position:fixed;bottom:0;left:0;right:0;display:flex}nav button{flex:1;border:0;margin:0;padding:14px 2px;font-size:13px}
-table{width:100%;border-collapse:collapse;font-size:12px}td,th{border:1px solid #999;padding:4px}.sc{overflow:auto;background:#fff}
-@media print{header,nav,.np{display:none!important}body{background:#fff;padding:0}@page{size:A4;margin:10mm}}
-</style></head><body>
-<header><h1>Bhatia Bag Co.</h1><small>Manufacturers & Wholesalers since 2000</small>
-<small style="color:var(--g)">All-India Wholesale Supply & Bulk Manufacturing | GSTIN: 09ASFPB6198R1ZW | Direct Factory Rates (Since 2000)</small></header>
-<main id="m"></main>
-<nav><button onclick="go('home')">Home</button><button onclick="go('cats')">Categories</button><button onclick="go('cart')">Cart</button><button onclick="go('wish')">Wishlist</button><button onclick="go('contact')">Contact</button></nav>
-<script src="app.js"></script></body></html>
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <title>Bhatia Bag Co. | Premium Wholesale Bag Manufacturer, Meerut</title>
+  <meta name="description" content="Direct factory wholesale bags since 2000 in Malyana, Meerut. School bags, pitthu bags, and ladies handbags.">
+  <meta name="theme-color" content="#560B1A">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --maroon: #560B1A;
+      --maroon-light: #7A1429;
+      --gold: #D4AF37;
+      --gold-light: #F3E5AB;
+      --bg: #F8F5F2;
+      --card: #FFFFFF;
+      --text: #222222;
+      --muted: #666666;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0;
+      font-family: 'Poppins', system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding-bottom: 84px;
+    }
+
+    /* Premium Header */
+    header {
+      background: linear-gradient(135deg, #3D0712 0%, var(--maroon) 60%, var(--maroon-light) 100%);
+      color: #fff;
+      padding: 14px 16px;
+      border-bottom: 3px solid var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.22);
+    }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .brand img {
+      width: 50px;
+      height: 50px;
+      border-radius: 12px;
+      border: 2px solid var(--gold);
+      object-fit: cover;
+      background: #fff;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    }
+    .brand h1 {
+      margin: 0;
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: 19px;
+      letter-spacing: 0.8px;
+      color: var(--gold-light);
+      line-height: 1.1;
+    }
+    .brand p {
+      margin: 3px 0 0;
+      font-size: 10.5px;
+      color: #E8D7B0;
+      letter-spacing: 0.4px;
+    }
+    .since-badge {
+      background: rgba(212, 175, 55, 0.16);
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      padding: 4px 9px;
+      border-radius: 20px;
+      font-size: 10px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    /* Hero Banner */
+    .hero {
+      margin: 14px;
+      background: linear-gradient(120deg, var(--maroon) 0%, #8A1C33 100%);
+      border-radius: 16px;
+      padding: 18px 16px;
+      color: #fff;
+      border: 1px solid rgba(212,175,55,0.45);
+      box-shadow: 0 6px 18px rgba(86, 11, 26, 0.22);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero h2 {
+      margin: 0 0 4px;
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: 18px;
+      color: var(--gold-light);
+    }
+    .hero p {
+      margin: 0 0 12px;
+      font-size: 12px;
+      color: #f4ecec;
+      line-height: 1.45;
+    }
+    .hero-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .chip {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(243,229,171,0.35);
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 10.5px;
+      color: #fff;
+    }
+
+    /* Category Filter Tabs */
+    .tabs {
+      display: flex;
+      gap: 8px;
+      padding: 2px 14px 12px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+    .tabs::-webkit-scrollbar { display: none; }
+    .tab {
+      background: #fff;
+      color: var(--maroon);
+      border: 1.5px solid #DFD3C3;
+      padding: 7px 14px;
+      border-radius: 22px;
+      font-size: 12px;
+      font-weight: 500;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .tab.active {
+      background: var(--maroon);
+      color: var(--gold-light);
+      border-color: var(--gold);
+      box-shadow: 0 3px 10px rgba(86,11,26,0.25);
+    }
+
+    /* Catalog Section */
+    main { max-width: 980px; margin: auto; padding: 0 14px; }
+    .section-title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin: 6px 0 12px;
+    }
+    .section-title h3 {
+      margin: 0;
+      font-size: 16px;
+      color: var(--maroon);
+      font-weight: 600;
+    }
+    .section-title span { font-size: 11.5px; color: var(--muted); }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid #EAE2D7;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease;
+    }
+    .card:active { transform: scale(0.98); }
+    .img-wrap {
+      position: relative;
+      background: #F1ECE6;
+      aspect-ratio: 1 / 1;
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .cat-tag {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      background: rgba(86, 11, 26, 0.88);
+      color: var(--gold-light);
+      font-size: 9.5px;
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-weight: 500;
+      backdrop-filter: blur(4px);
+    }
+    .card-body {
+      padding: 10px 11px 12px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .card-body h4 {
+      margin: 0 0 4px;
+      font-size: 13.5px;
+      color: var(--maroon);
+      font-weight: 600;
+      line-height: 1.3;
+    }
+    .meta {
+      font-size: 11px;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .rate-note {
+      font-size: 10.5px;
+      color: #8A6D1C;
+      background: #FDF7E3;
+      border: 1px dashed #DFC46C;
+      padding: 4px 7px;
+      border-radius: 6px;
+      text-align: center;
+      margin-bottom: 9px;
+      font-weight: 500;
+    }
+    .wa-btn {
+      margin-top: auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: linear-gradient(135deg, #25D366, #1EBE57);
+      color: #fff;
+      text-decoration: none;
+      padding: 8px 10px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      box-shadow: 0 3px 8px rgba(37,211,102,0.28);
+    }
+
+    /* Footer Address */
+    .footer-box {
+      margin: 22px 14px 10px;
+      background: #fff;
+      border-radius: 14px;
+      padding: 14px;
+      border: 1px solid #EAE2D7;
+      text-align: center;
+      font-size: 12px;
+      color: #444;
+    }
+    .footer-box strong { color: var(--maroon); display: block; font-size: 13px; margin-bottom: 3px; }
+
+    /* Bottom App Navigation Bar */
+    .bottom-bar {
+      position: fixed;
+      bottom: 0; left: 0; right: 0;
+      background: #fff;
+      border-top: 2px solid var(--gold);
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      padding: 8px 10px;
+      gap: 8px;
+      box-shadow: 0 -4px 16px rgba(0,0,0,0.08);
+      z-index: 100;
+    }
+    .nav-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      padding: 9px 6px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .btn-call { background: var(--maroon); color: var(--gold-light); }
+    .btn-wa { background: #25D366; color: #fff; }
+    .btn-map { background: #F3EDE5; color: var(--maroon); border: 1px solid #DFD3C3; }
+
+    /* Full Image Modal */
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.9);
+      z-index: 200;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal.open { display: flex; }
+    .modal img {
+      max-width: 100%;
+      max-height: 85vh;
+      border-radius: 12px;
+      border: 2px solid var(--gold);
+    }
+    .modal-close {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      background: var(--maroon);
+      color: var(--gold-light);
+      border: 1px solid var(--gold);
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      font-size: 20px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="brand">
+      <img src="icon.png" alt="Bhatia Bag Co.">
+      <div>
+        <h1>BHATIA BAG CO.</h1>
+        <p>Manufacturer & Wholesaler • Meerut</p>
+      </div>
+    </div>
+    <div class="since-badge">EST. 2000</div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="hero">
+    <h2>Direct Factory Wholesale</h2>
+    <p>School Bags, Pitthu Bags & Ladies Handbags — Strictly Bulk Orders Only. Best Factory Rates on WhatsApp.</p>
+    <div class="hero-chips">
+      <span class="chip">✓ Bulk Orders Only</span>
+      <span class="chip">✓ Custom Rate Per Party</span>
+      <span class="chip">✓ All India Supply</span>
+    </div>
+  </section>
+
+  <!-- Category Filter -->
+  <div class="tabs">
+    <button class="tab active" onclick="filterBags('All', this)">All Bags</button>
+    <button class="tab" onclick="filterBags('Ladies Handbag', this)">Ladies Handbags</button>
+    <button class="tab" onclick="filterBags('School Bag', this)">School Bags</button>
+    <button class="tab" onclick="filterBags('Pitthu Bag', this)">Pitthu Bags</button>
+  </div>
+
+  <!-- Product Grid -->
+  <main>
+    <div class="section-title">
+      <h3>Latest Collection</h3>
+      <span id="item-count">1 Design</span>
+    </div>
+    <div id="catalog-container" class="grid"></div>
+  </main>
+
+  <!-- Address Box -->
+  <div class="footer-box">
+    <strong>Bhatia Bag Co. (Malyana, Meerut)</strong>
+    Holi Chowk, Near Rama School, Malyana, Meerut, Uttar Pradesh – 250002<br>
+    Phone / WhatsApp: +91 7983458700
+  </div>
+
+  <!-- Bottom Sticky App Bar -->
+  <div class="bottom-bar">
+    <a href="tel:+917983458700" class="nav-btn btn-call">📞 Call Now</a>
+    <a href="https://wa.me/917983458700?text=Hello%20Bhatia%20Bag%20Co.,%20mujhe%20wholesale%20bulk%20bags%20ki%20jankari%20chahiye." target="_blank" class="nav-btn btn-wa">💬 WhatsApp</a>
+    <a href="https://maps.google.com/?q=Bhatiya+Bag+Co+Malyana+Meerut" target="_blank" class="nav-btn btn-map">📍 Location</a>
+  </div>
+
+  <!-- Image Zoom Modal -->
+  <div id="imgModal" class="modal" onclick="closeModal()">
+    <button class="modal-close" onclick="closeModal()">×</button>
+    <img id="modalImg" src="" alt="Bag Preview">
+  </div>
+
+  <script>
+    // Naya bag add karne ke liye neeche comma lagakar ek naya { ... } block jod dein
+    const products = [
+      {
+        id: 1,
+        name: "Design 45 – Ladies Handbag",
+        category: "Ladies Handbag",
+        size: "Standard",
+        image: "45.jpg"
+      }
+    ];
+
+    const container = document.getElementById('catalog-container');
+    const itemCount = document.getElementById('item-count');
+
+    function renderBags(list) {
+      container.innerHTML = '';
+      itemCount.textContent = list.length + (list.length === 1 ? ' Design' : ' Designs');
+
+      if (list.length === 0) {
+        container.innerHTML = '<p style="grid-column:1/-1;text-align:center;color:#777;padding:24px 0;">Is category mein naye designs jald hi judenge.</p>';
+        return;
+      }
+
+      list.forEach(item => {
+        const card = document.createElement('div');
+        card.className = 'card';
+        const waText = encodeURIComponent(`Hello Bhatia Bag Co., mujhe "${item.name}" (${item.size}) ka bulk wholesale rate chahiye.`);
+        card.innerHTML = `
+          <div class="img-wrap" onclick="openModal('${item.image}')">
+            <img src="${item.image}" alt="${item.name}">
+            <span class="cat-tag">${item.category}</span>
+          </div>
+          <div class="card-body">
+            <h4>${item.name}</h4>
+            <div class="meta">Size: ${item.size}</div>
+            <div class="rate-note">Bulk Rate: Ask on WhatsApp</div>
+            <a class="wa-btn" target="_blank" href="https://wa.me/917983458700?text=${waText}">
+              Get Bulk Rate
+            </a>
+          </div>
+        `;
+        container.appendChild(card);
+      });
+    }
+
+    function filterBags(category, btn) {
+      document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      btn.classList.add('active');
+      if (category === 'All') {
+        renderBags(products);
+      } else {
+        renderBags(products.filter(p => p.category === category));
+      }
+    }
+
+    function openModal(src) {
+      document.getElementById('modalImg').src = src;
+      document.getElementById('imgModal').classList.add('open');
+    }
+
+    function closeModal() {
+      document.getElementById('imgModal').classList.remove('open');
+    }
+
+    // Start
+    renderBags(products);
+  </script>
+
+</body>
+</html>
